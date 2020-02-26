@@ -1,0 +1,26 @@
+ 测试app
+https://github.com/yao201212/can/wiki[点击安装]
+
+. 
+[点击安装](https://github.com/yao201212/can/wiki)
+. 
+"点击安装":itms-services://?action=download-manifest&url=https://25t3ks.coding-pages.com/DistributionSummary.plist
+
+
+
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSPOT</title>
+</head>
+<body>
+    <a href="itms-services://?action=download-manifest&url=https://25t3ks.coding-pages.com/DistributionSummary.plist">下载GSPot---ios测试版</a>
+</body>
+</html>
+     
+ 
